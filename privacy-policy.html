@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Privacy Policy for DualRec – Screen Recorder by BIHARIxFIRE (com.biharixfire.dualrec)." />
+  <title>Privacy Policy — DualRec – Screen Recorder</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --border: #e2e8f0;
+      --text: #0f172a;
+      --muted: #475569;
+      --heading: #1e293b;
+      --accent: #2563eb;
+      --code-bg: #f1f5f9;
+      --callout-bg: #eff6ff;
+      --callout-border: #bfdbfe;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0b1120;
+        --card: #111827;
+        --border: #1f2937;
+        --text: #e5e7eb;
+        --muted: #9ca3af;
+        --heading: #f3f4f6;
+        --accent: #60a5fa;
+        --code-bg: #1e293b;
+        --callout-bg: #172554;
+        --callout-border: #1d4ed8;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.65;
+      color: var(--text);
+      background: var(--bg);
+      margin: 0;
+      padding: 20px 14px 40px;
+    }
+    main {
+      max-width: 820px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 28px 22px;
+    }
+    @media (min-width: 640px) {
+      main { padding: 36px 34px; }
+    }
+    h1 {
+      margin: 0 0 12px;
+      font-size: 1.65rem;
+      line-height: 1.25;
+      color: var(--heading);
+    }
+    h2 {
+      margin: 1.75rem 0 0.65rem;
+      font-size: 1.15rem;
+      line-height: 1.35;
+      color: var(--heading);
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 6px;
+    }
+    p { margin: 0 0 0.85rem; }
+    ul {
+      margin: 0 0 0.95rem;
+      padding-left: 20px;
+    }
+    li { margin-bottom: 0.45rem; }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.88em;
+      background: var(--code-bg);
+      padding: 2px 6px;
+      border-radius: 6px;
+      word-break: break-word;
+    }
+    a {
+      color: var(--accent);
+      text-decoration: underline;
+      text-underline-offset: 2px;
+    }
+    .meta {
+      color: var(--muted);
+      font-size: 0.94rem;
+      background: var(--code-bg);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 14px 16px;
+      margin-bottom: 1.25rem;
+    }
+    .callout {
+      background: var(--callout-bg);
+      border: 1px solid var(--callout-border);
+      border-radius: 12px;
+      padding: 14px 16px;
+      margin: 1rem 0 1.25rem;
+      font-size: 0.95rem;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Privacy Policy — DualRec – Screen Recorder</h1>
+    <div class="meta">
+      <strong>App Name:</strong> DualRec – Screen Recorder<br />
+      <strong>Developer:</strong> BIHARIxFIRE<br />
+      <strong>Package / Application ID:</strong> <code>com.biharixfire.dualrec</code><br />
+      <strong>Privacy Policy URL:</strong> <a href="https://exambookpro.github.io/DualRec-Privacy-Policy/">https://exambookpro.github.io/DualRec-Privacy-Policy/</a><br />
+      <strong>Effective Date:</strong> 8 December 2026<br />
+      <strong>Last Updated:</strong> 9 December 2026<br />
+      <strong>Support &amp; Privacy Contact:</strong> <a href="mailto:eng.acrgp@gmail.com">eng.acrgp@gmail.com</a>
+    </div>
+
+    <h2>1. App Identity &amp; Scope</h2>
+    <p>
+      This Privacy Policy applies to <strong>DualRec – Screen Recorder</strong> (<code>com.biharixfire.dualrec</code>),
+      developed by <strong>BIHARIxFIRE</strong> for Android (Android 11 / API 30 and above, targeting Android 16 / API 36).
+    </p>
+    <ul>
+      <li><strong>Developer servers:</strong> BIHARIxFIRE does not operate backend servers, user accounts, or login systems, and does not upload your screen recordings, audio, or front-camera previews to any developer server.</li>
+      <li><strong>Third-party advertising SDKs:</strong> When online, DualRec integrates the <strong>Google Mobile Ads SDK (AdMob)</strong> and <strong>Google User Messaging Platform (UMP)</strong>, which transmit and process certain device, ad-interaction, approximate IP-location, and diagnostic signals directly with Google as described in Sections 7 and 8.</li>
+    </ul>
+
+    <h2>2. Screen Recording &amp; Android MediaProjection Permission</h2>
+    <p>
+      When you tap <strong>Start Recording</strong>, DualRec requests Android's system screen-capture authorization
+      (<code>MediaProjection</code>) and starts a foreground service (<code>FOREGROUND_SERVICE</code>,
+      <code>FOREGROUND_SERVICE_MEDIA_PROJECTION</code>) with a persistent recording notification
+      (<code>POST_NOTIFICATIONS</code> on Android 13+) and a partial wake lock (<code>WAKE_LOCK</code>, held only while
+      actively recording and released when paused or stopped).
+    </p>
+    <ul>
+      <li>Screen capture begins <strong>only</strong> after your explicit action and system consent confirmation.</li>
+      <li>Captured display frames are rendered locally via OpenGL ES and Android <code>MediaCodec</code> encoders into local MP4 video file(s) (Landscape, Portrait, or both).</li>
+      <li>Screen content is never streamed or uploaded by DualRec to BIHARIxFIRE.</li>
+    </ul>
+
+    <h2>3. Microphone Permission &amp; Audio Recording</h2>
+    <p>
+      Audio capture is optional and depends on your selected audio mode (<strong>No Audio</strong>,
+      <strong>Mic</strong>, <strong>Internal (Game/App)</strong>, or <strong>Internal + Mic</strong>).
+    </p>
+    <ul>
+      <li>If you choose an audio mode, DualRec requests Android's <code>RECORD_AUDIO</code> permission (required by Android for both microphone capture and internal <code>AudioPlaybackCapture</code>) and declares <code>FOREGROUND_SERVICE_MICROPHONE</code> when microphone recording is active.</li>
+      <li><strong>Microphone audio:</strong> Recorded locally from your device microphone with your chosen mic boost level.</li>
+      <li><strong>Internal audio:</strong> Recorded locally via Android's <code>AudioPlaybackCaptureConfiguration</code> for permitted media/game audio (excluding DualRec's own app audio via <code>excludeUid</code>).</li>
+      <li>Audio is encoded locally (AAC) directly into your saved MP4 file(s) and is never uploaded by DualRec. If you deny <code>RECORD_AUDIO</code>, recording proceeds muted.</li>
+    </ul>
+
+    <h2>4. Camera Permission &amp; Front-Camera Facecam</h2>
+    <p>
+      DualRec offers an optional <strong>Facecam Overlay</strong> toggle (off by default).
+    </p>
+    <ul>
+      <li>Enabling Facecam requires your explicit toggle and both Android's <code>CAMERA</code> permission and <strong>Display over other apps</strong> (<code>SYSTEM_ALERT_WINDOW</code>) permission, plus <code>FOREGROUND_SERVICE_CAMERA</code> while active during recording.</li>
+      <li>Facecam opens the front-facing camera (<code>LENS_FACING_FRONT</code>) solely to display a live, draggable floating preview window (<code>TextureView</code> preview-only session) over apps or games while recording.</li>
+      <li>Camera frames are <strong>not</strong> saved as separate camera files, <strong>not</strong> used for facial recognition or biometric profiling, and <strong>not</strong> transmitted off your device by DualRec. <em>(Because the floating preview is rendered on your screen during capture, it appears in the recorded MP4 screen video when enabled.)</em></li>
+    </ul>
+
+    <h2>5. Local Storage &amp; Saved Recordings</h2>
+    <p>DualRec writes and reads recordings and settings strictly on your device:</p>
+    <ul>
+      <li><strong>Default Save Location:</strong> Finalized MP4 files are saved through Android's <code>MediaStore</code> into your device's <code>Movies/DualRec</code> folder (<code>DualRec_&lt;timestamp&gt;_landscape.mp4</code> / <code>_portrait.mp4</code>).</li>
+      <li><strong>Custom Save Folder (Optional):</strong> If you pick a custom folder via Android's Storage Access Framework (<code>OpenDocumentTree</code>), DualRec persists read/write permission only for that user-selected folder URI to store and display your recordings there.</li>
+      <li><strong>Local App Preferences:</strong> Recording preferences (orientation mode, resolution, FPS, bitrate, audio mode, mic gain, facecam toggle, and custom folder URI) are saved locally in private <code>SharedPreferences</code> (<code>dualrec_prefs</code>).</li>
+      <li><strong>Saved Recordings Viewer:</strong> Queries <code>Movies/DualRec</code> and your optional custom folder solely to let you play, manually share (via Android's share sheet), or permanently delete recordings.</li>
+      <li><strong>Cloud Backup Disabled:</strong> App cloud backup and device-to-device data extraction are disabled (<code>android:allowBackup="false"</code>, with <code>backup_rules.xml</code> and <code>data_extraction_rules.xml</code> excluding all local files, databases, and preferences).</li>
+    </ul>
+
+    <h2>6. Server Transmission &amp; User-Initiated Sharing</h2>
+    <ul>
+      <li><strong>No developer-server transmission:</strong> DualRec has no user accounts and no custom backend APIs. Your MP4 recordings, audio streams, facecam feed, and settings are not transmitted to BIHARIxFIRE.</li>
+      <li><strong>User-initiated sharing:</strong> When you tap <strong>Share</strong> in Saved Recordings, Android opens the system share sheet (<code>Intent.ACTION_SEND</code>) so you can send the selected MP4 file to the app or contact you choose.</li>
+      <li><strong>Online ad &amp; consent requests:</strong> When your device is online and eligible to request banner ads on the Home or Saved Recordings screens, Google Mobile Ads and Google UMP communicate over HTTPS/TLS with Google servers (see Sections 7 and 8). All core recording features work offline.</li>
+    </ul>
+
+    <h2>7. Google AdMob Banner Advertising &amp; SDK Data Practices</h2>
+    <p>
+      DualRec is free and displays <strong>Banner Ads only</strong> (anchored adaptive banners) on the
+      <strong>Home</strong> screen and <strong>Saved Recordings</strong> screen:
+    </p>
+    <div class="callout">
+      <strong>No intrusive ads &amp; hidden during recording:</strong> DualRec does not use interstitial, rewarded,
+      app-open, or video ads. Banner ads are hidden completely (<code>View.GONE</code>) during active, paused, saving,
+      and facecam recording sessions.
+    </div>
+    <p>
+      DualRec uses the <strong>Google Mobile Ads Android SDK</strong>
+      (<code>com.google.android.libraries.ads.mobile.sdk:ads-mobile-sdk:1.7.0</code>), with <code>INTERNET</code>,
+      <code>ACCESS_NETWORK_STATE</code>, and SDK-merged permissions (<code>com.google.android.gms.permission.AD_ID</code>
+      and <code>android.permission.READ_BASIC_PHONE_STATE</code>). Debug builds use Google's official test ad unit ID.
+    </p>
+    <p>
+      Depending on your region, device settings, and consent choices, Google and its advertising partners may collect,
+      receive, and share:
+    </p>
+    <ul>
+      <li><strong>Device or other identifiers:</strong> Google Advertising ID (<code>AD_ID</code>) and app/device identifiers for ad delivery, frequency capping, fraud prevention, and attribution.</li>
+      <li><strong>Approximate location:</strong> IP-derived coarse/approximate location (DualRec does not request GPS or precise location permissions).</li>
+      <li><strong>App activity / interactions:</strong> Banner ad impressions, clicks, and ad interaction events.</li>
+      <li><strong>App info and diagnostics:</strong> SDK performance, latency, and crash/diagnostic telemetry related to ad rendering and consent handling.</li>
+    </ul>
+    <p>
+      For full details on Google's data practices, see
+      <a href="https://policies.google.com/technologies/partner-sites" rel="noopener noreferrer">Google Privacy &amp; Terms — Partner Sites</a>.
+    </p>
+
+    <h2>8. Google UMP Consent Management</h2>
+    <p>
+      DualRec integrates the <strong>Google User Messaging Platform (UMP) SDK</strong>
+      (<code>com.google.android.ump:user-messaging-platform:4.0.0</code>) on the Home and Saved Recordings screens before
+      initializing or requesting banner ads (<code>consentInformation.canRequestAds()</code>):
+    </p>
+    <ul>
+      <li>Where required by regional law (such as EEA/UK GDPR or applicable US state privacy laws), UMP checks for and presents Google's consent form when you launch the app.</li>
+      <li>On the <strong>Home</strong> screen, whenever privacy options are required in your region (<code>PrivacyOptionsRequirementStatus.REQUIRED</code>), DualRec displays a <strong>Privacy &amp; Ad Choices</strong> button so you can review, update, or withdraw consent anytime.</li>
+      <li>Consent state is managed locally by the UMP SDK and honored before requesting banner ads.</li>
+    </ul>
+
+    <h2>9. Diagnostics, Crash Reports, Analytics &amp; Third-Party SDKs</h2>
+    <ul>
+      <li><strong>No analytics or crash-reporting SDKs added by BIHARIxFIRE:</strong> DualRec does not integrate Google Analytics for Firebase, Firebase Crashlytics, Sentry, social media SDKs, or third-party behavioral trackers.</li>
+      <li><strong>Bundled libraries:</strong> Aside from standard AndroidX / Jetpack / Material UI libraries, the only third-party/monetization SDKs bundled in DualRec are the <strong>Google Mobile Ads SDK (1.7.0)</strong> and <strong>Google UMP SDK (4.0.0)</strong> (plus their standard AndroidX WorkManager / Play Services runtime dependencies), which may collect operational diagnostics/telemetry as described in Section 7.</li>
+      <li>Any application logs written by DualRec remain local to Android's system log buffer and are never uploaded by the app.</li>
+    </ul>
+
+    <h2>10. Data Retention, Deletion &amp; Sharing</h2>
+    <ul>
+      <li><strong>Recorded Videos:</strong> Stored locally in <code>Movies/DualRec</code> or your chosen folder until you delete them in <strong>Saved Recordings → Delete</strong> or through your device Gallery/Files app.</li>
+      <li><strong>Local App Preferences:</strong> Stored on-device until you clear app storage or uninstall DualRec (cloud backup is disabled).</li>
+      <li><strong>Ad &amp; Consent Data:</strong> BIHARIxFIRE does not store AdMob data on developer servers. Data processed by Google Mobile Ads and UMP is retained and governed under <a href="https://policies.google.com/privacy" rel="noopener noreferrer">Google's Privacy Policy</a>.</li>
+      <li><strong>No sale of personal data by developer:</strong> BIHARIxFIRE does not sell your personal data or recordings.</li>
+    </ul>
+
+    <h2>11. Children's Privacy</h2>
+    <p>
+      DualRec is intended for a general audience (ages 13 and older, or the applicable age of digital consent in your
+      jurisdiction) and is not directed to children under 13. DualRec sets <code>setTagForUnderAgeOfConsent(false)</code>
+      in UMP and does not knowingly collect personal information from children. If you believe a child's personal data
+      has been processed in connection with third-party ads or support inquiries, please contact us below.
+    </p>
+
+    <h2>12. Security Practices</h2>
+    <ul>
+      <li><strong>On-device media isolation:</strong> Screen videos, audio tracks, and camera previews stay on your device.</li>
+      <li><strong>Least-privilege &amp; explicit consent:</strong> Capture, microphone, camera, and overlay features start only after explicit user toggles and Android permission prompts; internal components (<code>RecordingsActivity</code>, <code>RecorderService</code>) are configured with <code>android:exported="false"</code>.</li>
+      <li><strong>Safe file &amp; storage handling:</strong> Output filenames are sanitized, canonical file paths are validated, custom SAF folder permissions are verified before saving, and Android cloud backups/transfers are disabled (<code>allowBackup="false"</code>).</li>
+      <li><strong>Encrypted transit for SDK traffic:</strong> Network requests made by Google Mobile Ads and UMP use HTTPS/TLS encryption in transit.</li>
+    </ul>
+
+    <h2>13. Your Privacy Rights &amp; Contact Information</h2>
+    <p>
+      Depending on where you live (including EEA/UK GDPR, US state privacy laws, or other applicable regulations), you
+      may exercise control over your data and privacy preferences:
+    </p>
+    <ul>
+      <li><strong>Manage Ad Consent:</strong> Tap <strong>Privacy &amp; Ad Choices</strong> on DualRec's Home screen (visible where required by regional law).</li>
+      <li><strong>Reset or Delete Advertising ID:</strong> Open Android <em>Settings → Google / Privacy → Ads</em> to reset or delete your Advertising ID or limit ad personalization.</li>
+      <li><strong>Delete Recordings &amp; App Data:</strong> Delete files in <strong>Saved Recordings</strong>, or clear storage / uninstall DualRec in Android Settings.</li>
+      <li><strong>Contact BIHARIxFIRE:</strong> For privacy inquiries or requests, email <a href="mailto:eng.acrgp@gmail.com">eng.acrgp@gmail.com</a>.</li>
+    </ul>
+
+    <h2>14. Changes to This Privacy Policy</h2>
+    <p>
+      We may update this Privacy Policy periodically to reflect app updates, SDK changes, or legal requirements.
+      Updated versions will be posted at this URL with a revised <strong>Last Updated</strong> date.
+    </p>
+  </main>
+</body>
+</html>
